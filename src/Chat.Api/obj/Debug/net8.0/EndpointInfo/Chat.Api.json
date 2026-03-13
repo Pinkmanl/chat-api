@@ -1,0 +1,621 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Chat.Api",
+    "version": "v1"
+  },
+  "paths": {
+    "/api/auth/sign-up": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Sign up a new user with the provided username and password. Returns a token if successful.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/auth/sign-in": {
+      "post": {
+        "tags": [
+          "Auth"
+        ],
+        "summary": "Sign in an existing user with the provided username and password. Returns a token if successful.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/auth": {
+      "get": {
+        "tags": [
+          "Auth"
+        ],
+        "description": "",
+        "parameters": [
+          {
+            "name": "SearchTerm",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "PageIndex",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/messages": {
+      "post": {
+        "tags": [
+          "Message"
+        ],
+        "summary": "Method for sending a message to a chat room. The request body should contain the room ID and the message description.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Messages.Contracts.MessageRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Messages.Contracts.MessageRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Messages.Contracts.MessageRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Message"
+        ],
+        "summary": "Gets messages from a chat room. The request should contain the room ID and pagination parameters (page number and page size) as query parameters.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "RoomId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "SearchTerm",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "PageIndex",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Message"
+        ],
+        "summary": "Updates the description of a message. The request should contain the message ID as a route parameter and the new description in the request body.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "description": "",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Messages.Contracts.UpdateMessageRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Messages.Contracts.UpdateMessageRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Messages.Contracts.UpdateMessageRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Message"
+        ],
+        "summary": "Deletes a message. The request should contain the message ID as a route parameter.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "description": "",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/rooms": {
+      "post": {
+        "tags": [
+          "Room"
+        ],
+        "summary": "Creates a new room based on the specified request data.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Rooms.Contracts.RoomRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Rooms.Contracts.RoomRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Rooms.Contracts.RoomRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "get": {
+        "tags": [
+          "Room"
+        ],
+        "summary": "Gets the list of rooms that the user is a member of, based on the specified filter criteria in the request.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "RoomId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "UserId",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageIndex",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "PageSize",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          },
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/rooms/join-room": {
+      "post": {
+        "tags": [
+          "Room"
+        ],
+        "summary": "joins the user to the specified room based on the provided request data.",
+        "description": "",
+        "parameters": [
+          {
+            "name": "Accept-Language",
+            "in": "header",
+            "allowEmptyValue": true,
+            "schema": {
+              "enum": [
+                "UZ",
+                "RU",
+                "EN",
+                "UZ-CYRL"
+              ],
+              "default": "UZ"
+            },
+            "example": "UZ"
+          }
+        ],
+        "requestBody": {
+          "description": "",
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Rooms.Contracts.JoinRoomRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Rooms.Contracts.JoinRoomRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat.Api.Application.Services.Rooms.Contracts.JoinRoomRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Chat.Api.Application.Services.Messages.Contracts.MessageRequest": {
+        "type": "object",
+        "properties": {
+          "roomId": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Chat.Api.Application.Services.Messages.Contracts.UpdateMessageRequest": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Chat.Api.Application.Services.Rooms.Contracts.JoinRoomRequest": {
+        "type": "object",
+        "properties": {
+          "roomId": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Chat.Api.Application.Services.Rooms.Contracts.RoomRequest": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "nullable": true
+          },
+          "isGroup": {
+            "type": "boolean"
+          },
+          "userIds": {
+            "type": "array",
+            "items": {
+              "type": "integer",
+              "format": "int32"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest": {
+        "type": "object",
+        "properties": {
+          "userName": {
+            "type": "string",
+            "nullable": true
+          },
+          "password": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "securitySchemes": {
+      "Bearer": {
+        "type": "http",
+        "description": "JWT Bearer Authentication",
+        "scheme": "Bearer"
+      }
+    }
+  },
+  "security": [
+    {
+      "Bearer": [
+        "Bearer"
+      ]
+    }
+  ]
+}

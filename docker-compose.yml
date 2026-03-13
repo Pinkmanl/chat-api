@@ -1,0 +1,31 @@
+services:
+  guarantee-api:
+    container_name: edcom-portal-api
+    build:
+      context: .
+      dockerfile: src/Chat.Api/Dockerfile
+      args:
+        EDCOM_NUGET_USERNAME: ${EDCOM_NUGET_USERNAME}
+        EDCOM_NUGET_PASSWORD: ${EDCOM_NUGET_PASSWORD}
+      secrets:
+        - edcom_nuget_username
+        - edcom_nuget_password
+    environment:
+      - ASPNETCORE_ENVIRONMENT=${ASPNETCORE_ENVIRONMENT}
+    ports:
+      - "44000:8080"
+    restart: unless-stopped
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    networks:
+      - edcom-guarantee
+
+networks:
+  edcom-guarantee:
+    driver: bridge
+
+secrets:
+  edcom_nuget_username:
+    environment: EDCOM_NUGET_USERNAME
+  edcom_nuget_password:
+    environment: EDCOM_NUGET_PASSWORD

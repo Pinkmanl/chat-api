@@ -1,0 +1,73 @@
+**/.classpath
+**/.dockerignore
+**/.env
+# Git
+**/.git
+**/.gitignore
+**/.gitattributes
+
+# IDE & Editors
+**/.vs
+**/.vscode
+**/.idea
+**/.classpath
+**/.project
+**/.settings
+**/.toolstarget
+
+# Build artifacts
+**/bin
+**/obj
+**/out
+**/publish
+**/*.user
+**/*.*proj.user
+**/*.dbmdl
+**/*.jfm
+**/azds.yaml
+**/bin
+**/charts
+
+# Docker
+**/.dockerignore
+**/docker-compose*
+**/Dockerfile*
+
+# Dependencies
+**/node_modules
+**/npm-debug.log
+**/obj
+
+# Environment & Secrets
+**/.env
+**/.env.*
+**/secrets.dev.yaml
+**/values.dev.yaml
+
+# Tests
+**/*Tests/
+**/*.Tests/
+**/TestResults/
+
+# Documentation
+*.md
+LICENSE
+README.md
+!**/.gitignore
+!.git/HEAD
+!.git/config
+!.git/packed-refs
+!.git/refs/heads/**
+**/*.md
+!NuGet.config
+
+# Azure & Cloud
+**/azds.yaml
+**/charts
+
+# Logs & temp files
+**/logs
+**/*.log
+**/npm-debug.log
+**/.DS_Store
+**/Thumbs.db

@@ -1,0 +1,100 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Chat.Api</name>
+    </assembly>
+    <members>
+        <member name="M:Chat.Api.Controllers.AuthController.SingIn(Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest)">
+            <summary>
+            Sign up a new user with the provided username and password. Returns a token if successful.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Chat.Api.Controllers.AuthController.LogIn(Chat.Api.Application.Services.SimpleUsers.Contracts.SimpleUserRequest)">
+            <summary>
+            Sign in an existing user with the provided username and password. Returns a token if successful.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Chat.Api.Controllers.AuthorizedController">
+            <inheritdoc />
+        </member>
+        <member name="P:Chat.Api.Controllers.AuthorizedController.UserId">
+            <summary>
+            Current user identifier
+            </summary>
+        </member>
+        <member name="T:Chat.Api.Controllers.MessageController">
+            <inheritdoc />
+        </member>
+        <member name="M:Chat.Api.Controllers.MessageController.#ctor(Chat.Api.Application.Services.Messages.IMessageService,Chat.Api.Application.Services.Localization.ILocalizationService)">
+            <inheritdoc />
+        </member>
+        <member name="M:Chat.Api.Controllers.MessageController.SendMessageAsync(Chat.Api.Application.Services.Messages.Contracts.MessageRequest)">
+            <summary>
+            Method for sending a message to a chat room. The request body should contain the room ID and the message description.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Chat.Api.Controllers.MessageController.GetMessages(Chat.Api.Application.Services.Messages.Contracts.GetMessagesFilterRequest)">
+            <summary>
+            Gets messages from a chat room. The request should contain the room ID and pagination parameters (page number and page size) as query parameters.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Chat.Api.Controllers.MessageController.UpdateMessageAsync(System.Int32,Chat.Api.Application.Services.Messages.Contracts.UpdateMessageRequest)">
+            <summary>
+            Updates the description of a message. The request should contain the message ID as a route parameter and the new description in the request body.
+            </summary>
+            <param name="id"></param>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Chat.Api.Controllers.MessageController.UpdateMessageAsync(System.Int32)">
+            <summary>
+            Deletes a message. The request should contain the message ID as a route parameter.
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Chat.Api.Controllers.RoomController">
+            <inheritdoc />
+        </member>
+        <member name="M:Chat.Api.Controllers.RoomController.#ctor(Chat.Api.Application.Services.Rooms.IRoomService,Chat.Api.Application.Services.RoomUsers.IRoomUserService,Chat.Api.Application.Services.Localization.ILocalizationService)">
+            <inheritdoc />
+        </member>
+        <member name="M:Chat.Api.Controllers.RoomController.CreateRoom(Chat.Api.Application.Services.Rooms.Contracts.RoomRequest)">
+            <summary>
+            Creates a new room based on the specified request data.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Chat.Api.Controllers.RoomController.JoinRoom(Chat.Api.Application.Services.Rooms.Contracts.JoinRoomRequest)">
+            <summary>
+            joins the user to the specified room based on the provided request data.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="M:Chat.Api.Controllers.RoomController.GetRoomAsync(Chat.Api.Application.Services.RoomUsers.Contracts.RoomUserFilterRequest)">
+            <summary>
+            Gets the list of rooms that the user is a member of, based on the specified filter criteria in the request.
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="T:Chat.Api.Filters.HangfireAuthorizationFilter">
+            <summary>
+            Custom Hangfire dashboard authorization filter
+            </summary>
+        </member>
+        <member name="M:Chat.Api.Filters.HangfireAuthorizationFilter.Authorize(Hangfire.Dashboard.DashboardContext)">
+            <inheritdoc/>
+        </member>
+    </members>
+</doc>
