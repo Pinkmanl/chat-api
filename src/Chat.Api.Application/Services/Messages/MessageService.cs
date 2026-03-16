@@ -1,24 +1,19 @@
 ﻿using Chat.Api.Application.Repositories;
 using Chat.Api.Application.Services.Messages.Contracts;
+using Chat.Api.Application.Services.Notifications;
 using Chat.Api.Application.Services.Rooms;
 using Chat.Api.Domain.Abstractions;
 using Chat.Api.Domain.Entities;
 using Microsoft.AspNetCore.Http;
 using Microsoft.EntityFrameworkCore;
-using Org.BouncyCastle.Asn1.Ocsp;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using static Microsoft.EntityFrameworkCore.DbLoggerCategory;
 
 namespace Chat.Api.Application.Services.Messages;
 
 public class MessageService(
     IRepositoryBase<Message, int> messageRepository,
     IRepositoryBase<RoomUser, int> roomUserRepository,
-    IHttpContextAccessor httpContextAccessor) : IMessageService
+    IHttpContextAccessor httpContextAccessor,
+    IHubNotificationService notificationService) : IMessageService  // <-- qo'shildi
 {
     private int GetCurrentUserId()
     {
@@ -36,7 +31,7 @@ public class MessageService(
         var userId = GetCurrentUserId();
 
         var isMember = await roomUserRepository.GetAllAsQueryable()
-       .AnyAsync(x => x.RoomId == request.RoomId && x.UserId == userId);
+           .AnyAsync(x => x.RoomId == request.RoomId && x.UserId == userId);
 
         if (!isMember)
             return RoomErrors.NotFound;
@@ -50,7 +45,12 @@ public class MessageService(
 
         await messageRepository.AddAsync(message);
 
-        return MapToResponse(message);
+        var response = MapToResponse(message);
+
+        // ✅ Real-time: roomdagi hamma ulangan userlarga yuborish
+        await notificationService.SendMessageToRoomAsync(request.RoomId, response);
+
+        return response;
     }
 
     public async Task<Result<PagedList<MessageResponse>>> GetMessages(GetMessagesFilterRequest request)
@@ -84,14 +84,11 @@ public class MessageService(
 
         var mappedItems = items.Select(MapToResponse).ToList();
 
-        var pagedResult = new PagedList<MessageResponse>(
+        return new PagedList<MessageResponse>(
             mappedItems,
             totalCount,
             request.PageIndex,
-            request.PageSize
-        );
-
-        return pagedResult;
+            request.PageSize);
     }
 
     public async Task<Result<MessageResponse>> UpdateAsync(int id, UpdateMessageRequest request)
@@ -99,16 +96,18 @@ public class MessageService(
         var userId = GetCurrentUserId();
         var message = await messageRepository.GetByIdAsync(id);
 
-        if (message.SenderId == userId || message.IsDeleted)
-        {
-            message.Description = request.Description;
-            await messageRepository.UpdateAsync(message);
-            return MapToResponse(message);
-        }
-        else
-        {
+        if (message.SenderId != userId || message.IsDeleted)
             return RoomErrors.NotFound;
-        }
+
+        message.Description = request.Description;
+        await messageRepository.UpdateAsync(message);
+
+        var response = MapToResponse(message);
+
+        // ✅ Real-time: tahrirlangan xabarni yuborish
+        await notificationService.MessageUpdatedAsync(message.RoomId, response);
+
+        return response;
     }
 
     public async Task<Result> DeleteAsync(int id)
@@ -121,8 +120,11 @@ public class MessageService(
 
         message.IsDeleted = true;
         await messageRepository.UpdateAsync(message);
-        return Result.Success();
 
+        // ✅ Real-time: o'chirilgan xabarni yuborish
+        await notificationService.MessageDeletedAsync(message.RoomId, id);
+
+        return Result.Success();
     }
 
     private static MessageResponse MapToResponse(Message message) => new()
@@ -132,6 +134,6 @@ public class MessageService(
         RoomId = message.RoomId,
         CreatedAt = message.CreatedAt,
         IsDeleted = message.IsDeleted,
-        Description = message.IsDeleted ? "delete message" : message.Description,
+        Description = message.IsDeleted ? "deleted message" : message.Description,
     };
 }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "CH47v9ZlwcM=",
+  "dgSpecHash": "YCwc2gHEVJA=",
   "success": true,
-  "projectFilePath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj",
+  "projectFilePath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\abduv\\.nuget\\packages\\microsoft.entityframeworkcore\\8.0.20\\microsoft.entityframeworkcore.8.0.20.nupkg.sha512",
     "C:\\Users\\abduv\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\8.0.20\\microsoft.entityframeworkcore.abstractions.8.0.20.nupkg.sha512",

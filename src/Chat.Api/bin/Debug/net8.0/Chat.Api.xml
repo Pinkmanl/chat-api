@@ -54,7 +54,7 @@
             <param name="request"></param>
             <returns></returns>
         </member>
-        <member name="M:Chat.Api.Controllers.MessageController.UpdateMessageAsync(System.Int32)">
+        <member name="M:Chat.Api.Controllers.MessageController.DeleteMessageAsync(System.Int32)">
             <summary>
             Deletes a message. The request should contain the message ID as a route parameter.
             </summary>

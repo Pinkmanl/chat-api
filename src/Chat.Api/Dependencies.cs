@@ -8,6 +8,7 @@ using Chat.Api.Application.Services.FileStorage;
 using Chat.Api.Application.Services.FileStorage.Contracts;
 using Chat.Api.Application.Services.Localization;
 using Chat.Api.Application.Services.Messages;
+using Chat.Api.Application.Services.Notifications;
 using Chat.Api.Application.Services.Rooms;
 using Chat.Api.Application.Services.RoomUsers;
 using Chat.Api.Application.Services.SimpleUsers;
@@ -20,6 +21,7 @@ using Chat.Api.Infrastructure.Persistence;
 using Chat.Api.Infrastructure.Repositories;
 using Chat.Api.Infrastructure.RuleEngines;
 using Chat.Api.Middlewares;
+using Chat.Api.Services;
 using Hangfire;
 using Hangfire.PostgreSql;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
@@ -106,6 +108,7 @@ public static class Dependencies
         services.AddScoped<IMessageService, MessageService>();
         services.AddScoped<IRoomService, RoomService>();
         services.AddScoped<IRoomUserService, RoomUserService>();
+        services.AddScoped<IHubNotificationService, SignalRNotificationService>();
 
 
         services.AddScoped(typeof(IRepositoryBase<,>), typeof(RepositoryBase<,>));

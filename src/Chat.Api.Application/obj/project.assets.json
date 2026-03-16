@@ -2537,17 +2537,17 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
+      "projectUniqueName": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
       "projectName": "Chat.Api.Application",
-      "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
+      "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
       "packagesPath": "C:\\Users\\abduv\\.nuget\\packages\\",
-      "outputPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\obj\\",
+      "outputPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "D:\\study\\chat-api\\chat-api\\NuGet.Config",
+        "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\NuGet.Config",
         "C:\\Users\\abduv\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -2564,8 +2564,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
-              "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj"
+            "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
+              "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj"
             }
           }
         }

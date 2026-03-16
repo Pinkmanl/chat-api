@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Chat.Api.csproj": {}
+    "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Chat.Api.csproj": {}
   },
   "projects": {
-    "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj": {
+    "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
+        "projectUniqueName": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
         "projectName": "Chat.Api.Application",
-        "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
+        "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj",
         "packagesPath": "C:\\Users\\abduv\\.nuget\\packages\\",
-        "outputPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\obj\\",
+        "outputPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "D:\\study\\chat-api\\chat-api\\NuGet.Config",
+          "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\NuGet.Config",
           "C:\\Users\\abduv\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -34,8 +34,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
-                "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj"
+              "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
+                "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj"
               }
             }
           }
@@ -124,20 +124,20 @@
         }
       }
     },
-    "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
+    "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj",
         "projectName": "Chat.Api.Domain",
-        "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj",
+        "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj",
         "packagesPath": "C:\\Users\\abduv\\.nuget\\packages\\",
-        "outputPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\obj\\",
+        "outputPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "D:\\study\\chat-api\\chat-api\\NuGet.Config",
+          "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\NuGet.Config",
           "C:\\Users\\abduv\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -197,20 +197,20 @@
         }
       }
     },
-    "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj": {
+    "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj",
+        "projectUniqueName": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj",
         "projectName": "Chat.Api.Infrastructure",
-        "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj",
+        "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj",
         "packagesPath": "C:\\Users\\abduv\\.nuget\\packages\\",
-        "outputPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Infrastructure\\obj\\",
+        "outputPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Infrastructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "D:\\study\\chat-api\\chat-api\\NuGet.Config",
+          "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\NuGet.Config",
           "C:\\Users\\abduv\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -227,11 +227,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj": {
-                "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj"
+              "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj": {
+                "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj"
               },
-              "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
-                "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj"
+              "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj": {
+                "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Domain\\Chat.Api.Domain.csproj"
               }
             }
           }
@@ -311,20 +311,20 @@
         }
       }
     },
-    "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Chat.Api.csproj": {
+    "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Chat.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Chat.Api.csproj",
+        "projectUniqueName": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Chat.Api.csproj",
         "projectName": "Chat.Api",
-        "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Chat.Api.csproj",
+        "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Chat.Api.csproj",
         "packagesPath": "C:\\Users\\abduv\\.nuget\\packages\\",
-        "outputPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\obj\\",
+        "outputPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "D:\\study\\chat-api\\chat-api\\NuGet.Config",
+          "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\NuGet.Config",
           "C:\\Users\\abduv\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -341,11 +341,11 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj": {
-                "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj"
+              "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj": {
+                "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Chat.Api.Application.csproj"
               },
-              "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj": {
-                "projectPath": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj"
+              "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Infrastructure\\Chat.Api.Infrastructure.csproj"
               }
             }
           }
@@ -377,6 +377,14 @@
             "Microsoft.AspNetCore.Authentication.JwtBearer": {
               "target": "Package",
               "version": "[8.0.20, )"
+            },
+            "Microsoft.AspNetCore.SignalR.Client": {
+              "target": "Package",
+              "version": "[8.0.7, )"
+            },
+            "Microsoft.AspNetCore.SignalR.StackExchangeRedis": {
+              "target": "Package",
+              "version": "[8.0.7, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",

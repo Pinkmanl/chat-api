@@ -1,38 +1,78 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\study\\chat-api\\chat-api\\",
+  "WorkspaceRootPath": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api\\controllers\\authorizedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\authorizedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\services\\signalrnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\services\\signalrnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api.application\\services\\messages\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\dependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\dependencies.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api.application\\services\\messages\\contracts\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\contracts\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api.application\\services\\messages\\contracts\\getmessagesfilterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\notifications\\ihubnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\notifications\\ihubnotificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\messages\\contracts\\getmessagesfilterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\contracts\\getmessagesfilterrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api.application\\services\\messages\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\messagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\roomcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\chat.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\chat.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\auth\\authentication\\jwtbeareroptionssetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\auth\\authentication\\jwtbeareroptionssetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\messages\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\messageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\messages\\contracts\\updatemessagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\contracts\\updatemessagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\messages\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\imessageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|d:\\study\\chat-api\\chat-api\\src\\chat.api.application\\services\\messages\\contracts\\updatemessagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\contracts\\updatemessagerequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api.application\\services\\messages\\contracts\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AF85164-D185-48EB-824F-1ED2F608E212}|src\\Chat.Api.Application\\Chat.Api.Application.csproj|solutionrelative:src\\chat.api.application\\services\\messages\\contracts\\messageresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|c:\\users\\abduv\\onedrive\\desktop\\chat-api\\src\\chat.api\\controllers\\authorizedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03306132-68A3-43BC-956E-D1228F98A46E}|src\\Chat.Api\\Chat.Api.csproj|solutionrelative:src\\chat.api\\controllers\\authorizedcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -58,100 +98,220 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AuthorizedController.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Controllers\\AuthorizedController.cs",
-              "RelativeDocumentMoniker": "src\\Chat.Api\\Controllers\\AuthorizedController.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Controllers\\AuthorizedController.cs",
-              "RelativeToolTip": "src\\Chat.Api\\Controllers\\AuthorizedController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "SignalRNotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Services\\SignalRNotificationService.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Services\\SignalRNotificationService.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Services\\SignalRNotificationService.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Services\\SignalRNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T09:24:15.924Z"
+              "WhenOpened": "2026-03-16T05:03:22.195Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AuthController.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Controllers\\AuthController.cs",
-              "RelativeDocumentMoniker": "src\\Chat.Api\\Controllers\\AuthController.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Controllers\\AuthController.cs",
-              "RelativeToolTip": "src\\Chat.Api\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAANAAAAAAAAAA==",
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T09:24:14.465Z",
+              "WhenOpened": "2026-03-13T11:10:24.948Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MessageResponse.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
-              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
-              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T09:18:48.07Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "GetMessagesFilterRequest.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
-              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
-              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T07:41:32.835Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 7,
               "Title": "MessageController.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Controllers\\MessageController.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\MessageController.cs",
               "RelativeDocumentMoniker": "src\\Chat.Api\\Controllers\\MessageController.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api\\Controllers\\MessageController.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\MessageController.cs",
               "RelativeToolTip": "src\\Chat.Api\\Controllers\\MessageController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-13T07:09:08.37Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
+              "Title": "GetMessagesFilterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
+              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\GetMessagesFilterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T07:41:32.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Program.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Program.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T11:22:54.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\docker-compose.yml",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\docker-compose.yml",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\docker-compose.yml",
+              "RelativeToolTip": "src\\Chat.Api\\docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-03-16T08:24:20.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dependencies.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Dependencies.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Dependencies.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Dependencies.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Dependencies.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAIwG4AAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:14:05.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IHubNotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Notifications\\IHubNotificationService.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Notifications\\IHubNotificationService.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Notifications\\IHubNotificationService.cs",
+              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Notifications\\IHubNotificationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:42:14.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MessageService.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
+              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAowAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T04:43:29.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "JwtBearerOptionsSetup.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Auth\\Authentication\\JwtBearerOptionsSetup.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Auth\\Authentication\\JwtBearerOptionsSetup.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Auth\\Authentication\\JwtBearerOptionsSetup.cs",
+              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Auth\\Authentication\\JwtBearerOptionsSetup.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T05:06:38.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Chat.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Chat.Api.csproj",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Chat.Api.csproj",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Chat.Api.csproj",
+              "RelativeToolTip": "src\\Chat.Api\\Chat.Api.csproj",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBUAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-16T05:10:01.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RoomController.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\RoomController.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Controllers\\RoomController.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\RoomController.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Controllers\\RoomController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAACIAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:20:43.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\appsettings.json",
+              "RelativeToolTip": "src\\Chat.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-16T05:13:03.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
               "Title": "UpdateMessageRequest.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\UpdateMessageRequest.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\UpdateMessageRequest.cs",
               "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\UpdateMessageRequest.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\UpdateMessageRequest.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\UpdateMessageRequest.cs",
               "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\UpdateMessageRequest.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAArAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-13T07:01:28.201Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 16,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:24:14.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MessageResponse.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
+              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\Contracts\\MessageResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T09:18:48.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "IMessageService.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\IMessageService.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\IMessageService.cs",
               "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\IMessageService.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\IMessageService.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\IMessageService.cs",
               "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\IMessageService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBAAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-13T07:00:53.325Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "MessageService.cs",
-              "DocumentMoniker": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
-              "RelativeDocumentMoniker": "src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
-              "ToolTip": "D:\\study\\chat-api\\chat-api\\src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
-              "RelativeToolTip": "src\\Chat.Api.Application\\Services\\Messages\\MessageService.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAcwH4AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "AuthorizedController.cs",
+              "DocumentMoniker": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\AuthorizedController.cs",
+              "RelativeDocumentMoniker": "src\\Chat.Api\\Controllers\\AuthorizedController.cs",
+              "ToolTip": "C:\\Users\\abduv\\OneDrive\\Desktop\\chat-api\\src\\Chat.Api\\Controllers\\AuthorizedController.cs",
+              "RelativeToolTip": "src\\Chat.Api\\Controllers\\AuthorizedController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T06:59:24.408Z"
+              "WhenOpened": "2026-03-13T09:24:15.924Z"
             }
           ]
         },

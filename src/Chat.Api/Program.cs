@@ -3,17 +3,29 @@ using Chat.Api.Application.Helpers;
 using Chat.Api.Application.Jobs;
 using Chat.Api.Application.Services.FileStorage;
 using Chat.Api.Filters;
+using Chat.Api.Hubs;
 using Chat.Api.Infrastructure.Persistence;
 using Hangfire;
 using Microsoft.OpenApi.Models;
 using Minio;
+using StackExchange.Redis;
 using Swashbuckle.AspNetCore.SwaggerUI;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder
-    .ConfigureKestrel()
-    .ConfigureHostConfigurations();
+builder.Services.AddSignalR(options =>
+{
+    options.EnableDetailedErrors = builder.Environment.IsDevelopment();
+    options.MaximumReceiveMessageSize = 32 * 1024;
+    options.ClientTimeoutInterval = TimeSpan.FromSeconds(60);
+    options.KeepAliveInterval = TimeSpan.FromSeconds(15);
+})
+.AddStackExchangeRedis(
+    builder.Configuration.GetConnectionString("Redis")!,
+    options =>
+    {
+        options.Configuration.ChannelPrefix = RedisChannel.Literal("chat");
+    });
 
 builder.Services
     .ConfigureHangfire(builder.Configuration)
@@ -24,9 +36,14 @@ builder.Services
     .ConfigureDbContext(builder.Configuration)
     .ConfigureSwagger()
     .ConfigureControllers()
-    .ConfigureCors()
     .ConfigureGlobalExceptionHandler()
     .ConfigureHealthChecks();
+
+builder.Services.AddCors(o => o.AddDefaultPolicy(p =>
+    p.WithOrigins("null", "file://", "https://localhost:7167", "http://localhost:3000")
+     .AllowAnyHeader()
+     .AllowAnyMethod()
+     .AllowCredentials()));
 
 builder.Services.AddSingleton<IMinioClient>(sp =>
 {
@@ -41,10 +58,10 @@ builder.Services.AddSingleton<IMinioClient>(sp =>
 builder.Services.AddSingleton<MinioClient>(sp =>
 {
     var config = builder.Configuration.GetSection("Minio");
-    var endpoint   = config["Endpoint"];
-    var accessKey  = config["AccessKey"];
-    var secretKey  = config["SecretKey"];
-    var withSSL    = bool.Parse(config["WithSSL"] ?? "false");
+    var endpoint = config["Endpoint"];
+    var accessKey = config["AccessKey"];
+    var secretKey = config["SecretKey"];
+    var withSSL = bool.Parse(config["WithSSL"] ?? "false");
 
     if (string.IsNullOrEmpty(endpoint))
         throw new ArgumentException("MinIO endpoint bo'sh. appsettings.json → Minio bo'limini tekshiring.");
@@ -58,7 +75,7 @@ builder.Services.AddSingleton<MinioClient>(sp =>
 
 builder.Services.AddScoped<MinioService>();
 
-var app = builder.Build();
+var app = builder.Build();   
 
 ServiceProviderContainer.SetProvider(app.Services);
 
@@ -79,14 +96,17 @@ if (!app.Environment.IsProduction())
     });
 }
 
+app.UseWebSockets();
 app.UseRouting();
-app.UseCors();
+app.UseCors();               
 app.UseExceptionHandler();
 app.UseAuthentication();
 app.UseAuthorization();
+app.UseStaticFiles();
+app.UseForwardedHeaders();
 app.MapControllers();
 app.MapHealthChecks("/health");
-app.UseForwardedHeaders();
+app.MapHub<ChatHub>("/hubs/chat");
 
 await app.ApplyMigrationsAsync();
 

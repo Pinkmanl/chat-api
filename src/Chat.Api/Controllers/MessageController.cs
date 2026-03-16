@@ -55,7 +55,7 @@ public class MessageController(
     /// <param name="id"></param>
     /// <returns></returns>
     [HttpDelete]
-    public async Task<IResult> UpdateMessageAsync(int id)
+    public async Task<IResult> DeleteMessageAsync(int id)
     {
         var result = await messageService.DeleteAsync(id);
         return result.IsSuccess ? Results.Ok() : result.ToProblemDetails(localizationService);

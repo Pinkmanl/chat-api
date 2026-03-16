@@ -127,7 +127,7 @@
   },
   {
     "ContainingType": "Chat.Api.Controllers.MessageController",
-    "Method": "UpdateMessageAsync",
+    "Method": "DeleteMessageAsync",
     "RelativePath": "api/messages",
     "HttpMethod": "DELETE",
     "IsController": true,
